@@ -1,0 +1,79 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://nawitech.github.io/hiv-fhir-ig/ValueSet/entry.point> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "entry.point"] ; # 
+  fhir:meta [
+     fhir:lastUpdated [ fhir:v "2024-05-28T19:27:57.377923Z"^^xsd:dateTime ]
+  ] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet entry.point</b></p><a name=\"entry.point\"> </a><a name=\"hcentry.point\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Last updated: 2024-05-28 19:27:57+0000</p></div><ul><li>Include codes from<code>https://app.staging.openconceptlab.org/entry.point</code><span title=\"Version is explicitly stated to be 0.1.0\"> version ?0.1.0</span> where excludeWildcard  = true, excludeFuzzy  = true and includeSearchMeta  = true</li></ul></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://nawitech.github.io/hiv-fhir-ig/ValueSet/entry.point"^^xsd:anyURI ;
+     fhir:l <https://nawitech.github.io/hiv-fhir-ig/ValueSet/entry.point>
+  ] ; # 
+  fhir:identifier ( [
+     fhir:type [
+       fhir:coding ( [
+         fhir:system [
+           fhir:v "http://hl7.org/fhir/v2/0203"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/v2/0203>
+         ] ;
+         fhir:code [ fhir:v "ACSN" ] ;
+         fhir:display [ fhir:v "Accession ID" ]
+       ] ) ;
+       fhir:text [ fhir:v "Accession ID" ]
+     ] ;
+     fhir:system [
+       fhir:v "https://api.staging.openconceptlab.org"^^xsd:anyURI ;
+       fhir:l <https://api.staging.openconceptlab.org>
+     ] ;
+     fhir:value [ fhir:v "/orgs/Kenya_SMART_Guidelines/ValueSet/entry_point/" ]
+  ] ) ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "Entry Point"] ; # 
+  fhir:title [ fhir:v "Entry Point"] ; # 
+  fhir:status [ fhir:v "active"] ; # 
+  fhir:date [ fhir:v "2026-04-15T16:36:49+03:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "intellisoftkenya"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "intellisoftkenya" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://www.intellisoftkenya.com/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "0.1.0"] ; # 
+  fhir:compose [
+     fhir:include ( [
+       fhir:system [
+         fhir:v "https://app.staging.openconceptlab.org/entry.point"^^xsd:anyURI ;
+         fhir:l <https://app.staging.openconceptlab.org/entry.point>
+       ] ;
+       fhir:version [ fhir:v "0.1.0" ] ;
+       fhir:filter ( [
+         fhir:property [ fhir:v "excludeWildcard" ] ;
+         fhir:op [ fhir:v "=" ] ;
+         fhir:value [ fhir:v "true" ]
+       ] [
+         fhir:property [ fhir:v "excludeFuzzy" ] ;
+         fhir:op [ fhir:v "=" ] ;
+         fhir:value [ fhir:v "true" ]
+       ] [
+         fhir:property [ fhir:v "includeSearchMeta" ] ;
+         fhir:op [ fhir:v "=" ] ;
+         fhir:value [ fhir:v "true" ]
+       ] )
+     ] )
+  ] . # 
+
+# -------------------------------------------------------------------------------------
+

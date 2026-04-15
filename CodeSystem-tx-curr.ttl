@@ -1,0 +1,1158 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://nawitech.github.io/hiv-fhir-ig/CodeSystem/tx-curr> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "tx-curr"] ; # 
+  fhir:meta [
+     fhir:lastUpdated [ fhir:v "2024-07-16T12:55:55.565774Z"^^xsd:dateTime ]
+  ] ; # 
+  fhir:language [ fhir:v "en"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem tx-curr</b></p><a name=\"tx-curr\"> </a><a name=\"hctx-curr\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Last updated: 2024-07-16 12:55:55+0000; Language: en</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>URI</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>conceptclass</td><td>conceptclass</td><td>https://api.staging.openconceptlab.org/orgs/OCL/sources/Classes/concepts</td><td>string</td><td>Standard list of concept classes.</td></tr><tr><td>datatype</td><td>datatype</td><td>https://api.staging.openconceptlab.org/orgs/OCL/sources/Datatypes/concepts</td><td>string</td><td>Standard list of concept datatypes.</td></tr><tr><td>inactive</td><td>inactive</td><td>http://hl7.org/fhir/concept-properties</td><td>Coding</td><td>True if the concept is not considered active.</td></tr></table><p><b>Concepts</b></p><p>This  code system <code>https://app.staging.openconceptlab.org/#/orgs/Kenya_SMART_Guidelines/sources/tx_curr</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>conceptclass</b></td><td><b>datatype</b></td><td><b>inactive</b></td></tr><tr style=\"background-color: #ffeeee\"><td style=\"white-space:nowrap\">discontinuation_date<a name=\"tx-curr-discontinuation_date\"> </a></td><td>Discontinuation date</td><td/><td>Misc</td><td>Date</td><td>true</td></tr><tr style=\"background-color: #ffeeee\"><td style=\"white-space:nowrap\">9860125<a name=\"tx-curr-9860125\"> </a></td><td>New client</td><td/><td>Question</td><td>Coded</td><td>true</td></tr><tr style=\"background-color: #ffeeee\"><td style=\"white-space:nowrap\">9860119<a name=\"tx-curr-9860119\"> </a></td><td>Transfer in date</td><td/><td>Question</td><td>Date</td><td>true</td></tr><tr style=\"background-color: #ffeeee\"><td style=\"white-space:nowrap\">9860123<a name=\"tx-curr-9860123\"> </a></td><td>Yes</td><td>Generic answer to a question.</td><td>Misc</td><td>N/A</td><td>true</td></tr><tr style=\"background-color: #ffeeee\"><td style=\"white-space:nowrap\">9860121<a name=\"tx-curr-9860121\"> </a></td><td>No</td><td>Generic answer to a question.</td><td>Misc</td><td>N/A</td><td>true</td></tr><tr><td style=\"white-space:nowrap\">patient_age_group<a name=\"tx-curr-patient_age_group\"> </a></td><td>Patient Age group</td><td/><td>Misc</td><td>Coded</td><td/></tr><tr><td style=\"white-space:nowrap\">new_enrollment<a name=\"tx-curr-new_enrollment\"> </a></td><td>New Enrollment</td><td>Indication of whether the patient is newly initiating ART during the reporting period.</td><td>Misc</td><td>Boolean</td><td/></tr><tr><td style=\"white-space:nowrap\">current_on_art<a name=\"tx-curr-current_on_art\"> </a></td><td>Current on ART (TX_CURR)</td><td>Identifies patients currently receiving ongoing ART treatment.</td><td>Misc</td><td>Boolean</td><td/></tr><tr><td style=\"white-space:nowrap\">date_of_art_initiation<a name=\"tx-curr-date_of_art_initiation\"> </a></td><td>Date of ART Initiation</td><td>Date the patient started ART</td><td>Misc</td><td>Date</td><td/></tr><tr><td style=\"white-space:nowrap\">previous_art_experience<a name=\"tx-curr-previous_art_experience\"> </a></td><td>Previous ART experience</td><td>Capture if the patient has ever been on ART before.</td><td>Misc</td><td>Text</td><td/></tr><tr><td style=\"white-space:nowrap\">reason-for-treatment-interruption<a name=\"tx-curr-reason-for-treatment-interruption\"> </a></td><td>Reason for treatment interruption</td><td>Could be collected for patients restarting treatment.</td><td>Misc</td><td>Coded</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.C.DE2<a name=\"tx-curr-HIV.46C.46DE2\"> </a></td><td>TX_CURR at Beginning of Period</td><td/><td>Misc</td><td>Numeric</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.C.DE3<a name=\"tx-curr-HIV.46C.46DE3\"> </a></td><td>Date of Last Expected Contact</td><td/><td>Misc</td><td>Date</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.C.DE4<a name=\"tx-curr-HIV.46C.46DE4\"> </a></td><td>Date Last Seen</td><td/><td>Misc</td><td>Date</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.C.DE6<a name=\"tx-curr-HIV.46C.46DE6\"> </a></td><td>Duration of Treatment Interruption</td><td/><td>Misc</td><td>Date</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.C.DE7<a name=\"tx-curr-HIV.46C.46DE7\"> </a></td><td>Date LTF Identified</td><td/><td>Misc</td><td>Date</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.D.DE3<a name=\"tx-curr-HIV.46D.46DE3\"> </a></td><td>HIV testing services visit</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.D.DE4<a name=\"tx-curr-HIV.46D.46DE4\"> </a></td><td>HTS Setting</td><td/><td>Misc</td><td>Text</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.D.DE5<a name=\"tx-curr-HIV.46D.46DE5\"> </a></td><td>Entry point for community-level testing</td><td/><td>Misc</td><td>Coded</td><td/></tr><tr><td style=\"white-space:nowrap\">community-based<a name=\"tx-curr-community-based\"> </a></td><td>Community Based</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">other-community-based-testing<a name=\"tx-curr-other-community-based-testing\"> </a></td><td>Other community-based testing</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">HIV.D.DE6<a name=\"tx-curr-HIV.46D.46DE6\"> </a></td><td>Entry point for facility-level testing</td><td/><td>Misc</td><td>Coded</td><td/></tr><tr><td style=\"white-space:nowrap\">Index<a name=\"tx-curr-Index\"> </a></td><td>Index</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">emergency<a name=\"tx-curr-emergency\"> </a></td><td>Emergency</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">inpatient<a name=\"tx-curr-inpatient\"> </a></td><td>Inpatient</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">malnutrition<a name=\"tx-curr-malnutrition\"> </a></td><td>Malnutrition</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">pediatric-less-than-five-clinic<a name=\"tx-curr-pediatric-less-than-five-clinic\"> </a></td><td>Pediatric &lt;5 Clinic</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">pmtct-anc1-only<a name=\"tx-curr-pmtct-anc1-only\"> </a></td><td>PMTCT [ANC1-Only]</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">post-anc1-pregnancy<a name=\"tx-curr-post-anc1-pregnancy\"> </a></td><td>PMTCT [Post ANC1: Pregnancy/L&amp;D]</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">pmtct-anc1-breastfeeding<a name=\"tx-curr-pmtct-anc1-breastfeeding\"> </a></td><td>PMTCT [Post ANC1: Breastfeeding]</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">sns<a name=\"tx-curr-sns\"> </a></td><td>SNS</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">sti<a name=\"tx-curr-sti\"> </a></td><td>STI</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">tb<a name=\"tx-curr-tb\"> </a></td><td>TB</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">vct<a name=\"tx-curr-vct\"> </a></td><td>VCT</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">vmmc<a name=\"tx-curr-vmmc\"> </a></td><td>VMMC</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">other-pitc<a name=\"tx-curr-other-pitc\"> </a></td><td>Other PITC</td><td/><td>Misc</td><td>None</td><td/></tr><tr><td style=\"white-space:nowrap\">9921305<a name=\"tx-curr-9921305\"> </a></td><td>index</td><td>Refers to a document providing an index for the current document.</td><td>Misc</td><td>N/A</td><td/></tr></table><p><b>Additional Language Displays</b></p><table class=\"codes\"><tr><td><b>Code</b></td><td><b>Bengali (bn)</b></td><td><b>Spanish (es)</b></td><td><b>French (fr)</b></td><td><b>ht</b></td><td><b>Italian (it)</b></td><td><b>km</b></td><td><b>ne</b></td><td><b>Portuguese (pt)</b></td><td><b>Русский (Russian, ru)</b></td><td><b>rw</b></td><td><b>ti</b></td><td><b>ur</b></td></tr><tr><td>discontinuation_date</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>9860125</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>9860119</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>9860123</td><td>হ্যাঁ</td><td>Verdadero</td><td>Vrai</td><td>Vre</td><td>Vero</td><td>ចាស</td><td>हुन्छ</td><td>Verdadeiro</td><td>Да</td><td>Yego</td><td>እወ</td><td>ہاں</td></tr><tr><td>9860121</td><td>না</td><td>Falso</td><td>Faux</td><td>Fo</td><td>Falso</td><td>ទេ</td><td>हुँदैन</td><td>Falso</td><td>Нет</td><td>Muzima</td><td>ኣይትጥቀምን</td><td>نہیں</td></tr><tr><td>patient_age_group</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>new_enrollment</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>current_on_art</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>date_of_art_initiation</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>previous_art_experience</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>reason-for-treatment-interruption</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.C.DE2</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.C.DE3</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.C.DE4</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.C.DE6</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.C.DE7</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.D.DE3</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.D.DE4</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.D.DE5</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>community-based</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>other-community-based-testing</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>HIV.D.DE6</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>Index</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>emergency</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>inpatient</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>malnutrition</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>pediatric-less-than-five-clinic</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>pmtct-anc1-only</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>post-anc1-pregnancy</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>pmtct-anc1-breastfeeding</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>sns</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>sti</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>tb</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>vct</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>vmmc</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>other-pitc</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr><tr><td>9921305</td><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/><td/></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://app.staging.openconceptlab.org/#/orgs/Kenya_SMART_Guidelines/sources/tx_curr"^^xsd:anyURI ;
+     fhir:l <https://app.staging.openconceptlab.org/#/orgs/Kenya_SMART_Guidelines/sources/tx_curr>
+  ] ; # 
+  fhir:identifier ( [
+     fhir:type [
+       fhir:coding ( [
+         fhir:system [
+           fhir:v "http://hl7.org/fhir/v2/0203"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/v2/0203>
+         ] ;
+         fhir:code [ fhir:v "ACSN" ] ;
+         fhir:display [ fhir:v "Accession ID" ]
+       ] ) ;
+       fhir:text [ fhir:v "Accession ID" ]
+     ] ;
+     fhir:system [
+       fhir:v "https://api.staging.openconceptlab.org"^^xsd:anyURI ;
+       fhir:l <https://api.staging.openconceptlab.org>
+     ] ;
+     fhir:value [ fhir:v "/orgs/Kenya_SMART_Guidelines/CodeSystem/tx_curr/" ]
+  ] ) ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "HIV-Indicators"] ; # 
+  fhir:title [ fhir:v "HIV Indicators"] ; # 
+  fhir:status [ fhir:v "active"] ; # 
+  fhir:date [ fhir:v "2026-04-15T16:36:49+03:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "intellisoftkenya"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "intellisoftkenya" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://www.intellisoftkenya.com/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "0.1.1"] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "37"^^xsd:nonNegativeInteger] ; # 
+  fhir:property ( [
+     fhir:code [ fhir:v "conceptclass" ] ;
+     fhir:uri [
+       fhir:v "https://api.staging.openconceptlab.org/orgs/OCL/sources/Classes/concepts"^^xsd:anyURI ;
+       fhir:l <https://api.staging.openconceptlab.org/orgs/OCL/sources/Classes/concepts>
+     ] ;
+     fhir:description [ fhir:v "Standard list of concept classes." ] ;
+     fhir:type [ fhir:v "string" ]
+  ] [
+     fhir:code [ fhir:v "datatype" ] ;
+     fhir:uri [
+       fhir:v "https://api.staging.openconceptlab.org/orgs/OCL/sources/Datatypes/concepts"^^xsd:anyURI ;
+       fhir:l <https://api.staging.openconceptlab.org/orgs/OCL/sources/Datatypes/concepts>
+     ] ;
+     fhir:description [ fhir:v "Standard list of concept datatypes." ] ;
+     fhir:type [ fhir:v "string" ]
+  ] [
+     fhir:code [ fhir:v "inactive" ] ;
+     fhir:uri [
+       fhir:v "http://hl7.org/fhir/concept-properties"^^xsd:anyURI ;
+       fhir:l <http://hl7.org/fhir/concept-properties>
+     ] ;
+     fhir:description [ fhir:v "True if the concept is not considered active." ] ;
+     fhir:type [ fhir:v "Coding" ]
+  ] ) ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "discontinuation_date" ] ;
+     fhir:display [ fhir:v "Discontinuation date" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Discontinuation date" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Date"
+       ]
+     ] [
+       fhir:code [ fhir:v "inactive" ] ;
+       fhir:value [
+         a fhir:Boolean ;
+         fhir:v true
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "9860125" ] ;
+     fhir:display [ fhir:v "New client" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "New client" ]
+     ] [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:value [ fhir:v "New patient" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Question"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Coded"
+       ]
+     ] [
+       fhir:code [ fhir:v "inactive" ] ;
+       fhir:value [
+         a fhir:Boolean ;
+         fhir:v true
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "9860119" ] ;
+     fhir:display [ fhir:v "Transfer in date" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Transfer in date" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Question"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Date"
+       ]
+     ] [
+       fhir:code [ fhir:v "inactive" ] ;
+       fhir:value [
+         a fhir:Boolean ;
+         fhir:v true
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "9860123" ] ;
+     fhir:display [ fhir:v "Yes" ] ;
+     fhir:definition [ fhir:v "Generic answer to a question." ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Yes" ]
+     ] [
+       fhir:language [ fhir:v "fr" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Oui" ]
+     ] [
+       fhir:language [ fhir:v "rw" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Yego" ]
+     ] [
+       fhir:language [ fhir:v "ti" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "እወ" ]
+     ] [
+       fhir:language [ fhir:v "es" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Sí" ]
+     ] [
+       fhir:language [ fhir:v "ru" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Да" ]
+     ] [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:value [ fhir:v "True" ]
+     ] [
+       fhir:language [ fhir:v "fr" ] ;
+       fhir:value [ fhir:v "Vrai" ]
+     ] [
+       fhir:language [ fhir:v "es" ] ;
+       fhir:value [ fhir:v "Verdadero" ]
+     ] [
+       fhir:language [ fhir:v "it" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Sì" ]
+     ] [
+       fhir:language [ fhir:v "it" ] ;
+       fhir:value [ fhir:v "Vero" ]
+     ] [
+       fhir:language [ fhir:v "pt" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Sim" ]
+     ] [
+       fhir:language [ fhir:v "pt" ] ;
+       fhir:value [ fhir:v "Verdadeiro" ]
+     ] [
+       fhir:language [ fhir:v "bn" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "হ্যাঁ" ]
+     ] [
+       fhir:language [ fhir:v "ht" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Wi" ]
+     ] [
+       fhir:language [ fhir:v "ht" ] ;
+       fhir:value [ fhir:v "Vre" ]
+     ] [
+       fhir:language [ fhir:v "ur" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "ہاں" ]
+     ] [
+       fhir:language [ fhir:v "km" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "បាទ" ]
+     ] [
+       fhir:language [ fhir:v "km" ] ;
+       fhir:value [ fhir:v "ចាស" ]
+     ] [
+       fhir:language [ fhir:v "ne" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "हुन्छ" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "N/A"
+       ]
+     ] [
+       fhir:code [ fhir:v "inactive" ] ;
+       fhir:value [
+         a fhir:Boolean ;
+         fhir:v true
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "9860121" ] ;
+     fhir:display [ fhir:v "No" ] ;
+     fhir:definition [ fhir:v "Generic answer to a question." ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "No" ]
+     ] [
+       fhir:language [ fhir:v "fr" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Non" ]
+     ] [
+       fhir:language [ fhir:v "rw" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Muzima" ]
+     ] [
+       fhir:language [ fhir:v "ti" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "ኣይትጥቀምን" ]
+     ] [
+       fhir:language [ fhir:v "es" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "No" ]
+     ] [
+       fhir:language [ fhir:v "ru" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Нет" ]
+     ] [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:value [ fhir:v "False" ]
+     ] [
+       fhir:language [ fhir:v "fr" ] ;
+       fhir:value [ fhir:v "Faux" ]
+     ] [
+       fhir:language [ fhir:v "es" ] ;
+       fhir:value [ fhir:v "Falso" ]
+     ] [
+       fhir:language [ fhir:v "it" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "No" ]
+     ] [
+       fhir:language [ fhir:v "it" ] ;
+       fhir:value [ fhir:v "Falso" ]
+     ] [
+       fhir:language [ fhir:v "pt" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Não" ]
+     ] [
+       fhir:language [ fhir:v "pt" ] ;
+       fhir:value [ fhir:v "Falso" ]
+     ] [
+       fhir:language [ fhir:v "bn" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "না" ]
+     ] [
+       fhir:language [ fhir:v "ht" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "Non" ]
+     ] [
+       fhir:language [ fhir:v "ht" ] ;
+       fhir:value [ fhir:v "Fo" ]
+     ] [
+       fhir:language [ fhir:v "ur" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "نہیں" ]
+     ] [
+       fhir:language [ fhir:v "km" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "ទេ" ]
+     ] [
+       fhir:language [ fhir:v "ne" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "FULLY_SPECIFIED" ]
+       ] ;
+       fhir:value [ fhir:v "हुँदैन" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "N/A"
+       ]
+     ] [
+       fhir:code [ fhir:v "inactive" ] ;
+       fhir:value [
+         a fhir:Boolean ;
+         fhir:v true
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "patient_age_group" ] ;
+     fhir:display [ fhir:v "Patient Age group" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Patient Age group" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Coded"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "new_enrollment" ] ;
+     fhir:display [ fhir:v "New Enrollment" ] ;
+     fhir:definition [ fhir:v "Indication of whether the patient is newly initiating ART during the reporting period." ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "New Enrollment" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Boolean"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "current_on_art" ] ;
+     fhir:display [ fhir:v "Current on ART (TX_CURR)" ] ;
+     fhir:definition [ fhir:v "Identifies patients currently receiving ongoing ART treatment." ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Current on ART (TX_CURR)" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Boolean"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "date_of_art_initiation" ] ;
+     fhir:display [ fhir:v "Date of ART Initiation" ] ;
+     fhir:definition [ fhir:v "Date the patient started ART" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Date of ART Initiation" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Date"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "previous_art_experience" ] ;
+     fhir:display [ fhir:v "Previous ART experience" ] ;
+     fhir:definition [ fhir:v "Capture if the patient has ever been on ART before." ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Previous ART experience" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Text"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "reason-for-treatment-interruption" ] ;
+     fhir:display [ fhir:v "Reason for treatment interruption" ] ;
+     fhir:definition [ fhir:v "Could be collected for patients restarting treatment." ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Reason for treatment interruption" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Coded"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.C.DE2" ] ;
+     fhir:display [ fhir:v "TX_CURR at Beginning of Period" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "TX_CURR at Beginning of Period" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Numeric"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.C.DE3" ] ;
+     fhir:display [ fhir:v "Date of Last Expected Contact" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Date of Last Expected Contact" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Date"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.C.DE4" ] ;
+     fhir:display [ fhir:v "Date Last Seen" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Date Last Seen" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Date"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.C.DE6" ] ;
+     fhir:display [ fhir:v "Duration of Treatment Interruption" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Duration of Treatment Interruption" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Date"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.C.DE7" ] ;
+     fhir:display [ fhir:v "Date LTF Identified" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Date LTF Identified" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Date"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.D.DE3" ] ;
+     fhir:display [ fhir:v "HIV testing services visit" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "HIV testing services visit" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.D.DE4" ] ;
+     fhir:display [ fhir:v "HTS Setting" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "HTS Setting" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Text"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.D.DE5" ] ;
+     fhir:display [ fhir:v "Entry point for community-level testing" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Entry point for community-level testing" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Coded"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "community-based" ] ;
+     fhir:display [ fhir:v "Community Based" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Community Based" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "other-community-based-testing" ] ;
+     fhir:display [ fhir:v "Other community-based testing" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Other community-based testing" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "HIV.D.DE6" ] ;
+     fhir:display [ fhir:v "Entry point for facility-level testing" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Entry point for facility-level testing" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Coded"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "Index" ] ;
+     fhir:display [ fhir:v "Index" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Index" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "emergency" ] ;
+     fhir:display [ fhir:v "Emergency" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Emergency" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "inpatient" ] ;
+     fhir:display [ fhir:v "Inpatient" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Inpatient" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "malnutrition" ] ;
+     fhir:display [ fhir:v "Malnutrition" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Malnutrition" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "pediatric-less-than-five-clinic" ] ;
+     fhir:display [ fhir:v "Pediatric <5 Clinic" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Pediatric <5 Clinic" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "pmtct-anc1-only" ] ;
+     fhir:display [ fhir:v "PMTCT [ANC1-Only]" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "PMTCT [ANC1-Only]" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "post-anc1-pregnancy" ] ;
+     fhir:display [ fhir:v "PMTCT [Post ANC1: Pregnancy/L&D]" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "PMTCT [Post ANC1: Pregnancy/L&D]" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "pmtct-anc1-breastfeeding" ] ;
+     fhir:display [ fhir:v "PMTCT [Post ANC1: Breastfeeding]" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "PMTCT [Post ANC1: Breastfeeding]" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "sns" ] ;
+     fhir:display [ fhir:v "SNS" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "SNS" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "sti" ] ;
+     fhir:display [ fhir:v "STI" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "STI" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "tb" ] ;
+     fhir:display [ fhir:v "TB" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "TB" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "vct" ] ;
+     fhir:display [ fhir:v "VCT" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "VCT" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "vmmc" ] ;
+     fhir:display [ fhir:v "VMMC" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "VMMC" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "other-pitc" ] ;
+     fhir:display [ fhir:v "Other PITC" ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:use [
+         fhir:code [ fhir:v "Fully-Specified" ]
+       ] ;
+       fhir:value [ fhir:v "Other PITC" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "None"
+       ]
+     ] )
+  ] [
+     fhir:code [ fhir:v "9921305" ] ;
+     fhir:display [ fhir:v "index" ] ;
+     fhir:definition [ fhir:v "Refers to a document providing an index for the current document." ] ;
+     fhir:designation ( [
+       fhir:language [ fhir:v "en" ] ;
+       fhir:value [ fhir:v "index" ]
+     ] ) ;
+     fhir:property ( [
+       fhir:code [ fhir:v "conceptclass" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "Misc"
+       ]
+     ] [
+       fhir:code [ fhir:v "datatype" ] ;
+       fhir:value [
+         a fhir:String ;
+         fhir:v "N/A"
+       ]
+     ] )
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

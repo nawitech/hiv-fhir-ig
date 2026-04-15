@@ -1,0 +1,84 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "HIV.D.DE6",
+  "meta" : {
+    "lastUpdated" : "2024-06-18T13:53:01.296973Z"
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet HIV.D.DE6</b></p><a name=\"HIV.D.DE6\"> </a><a name=\"hcHIV.D.DE6\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Last updated: 2024-06-18 13:53:01+0000</p></div><ul><li>Include these codes as defined in <code>https://fhir.staging.openconceptlab.org/orgs/Kenya_SMART_Guidelines/ValueSet/HIV.D.DE6/</code><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td>emergency</td><td/></tr><tr><td>pmtct-anc1-only</td><td/></tr><tr><td>post-anc1-pregnancy</td><td/></tr><tr><td>tb</td><td/></tr><tr><td>pediatric-less-than-five-clinic</td><td/></tr><tr><td>pmtct-anc1-breastfeeding</td><td/></tr><tr><td>vct</td><td/></tr><tr><td>vmmc</td><td/></tr><tr><td>Index</td><td/></tr><tr><td>malnutrition</td><td/></tr><tr><td>inpatient</td><td/></tr><tr><td>sns</td><td/></tr><tr><td>sti</td><td/></tr><tr><td>other-pitc</td><td/></tr></table></li></ul></div>"
+  },
+  "url" : "https://nawitech.github.io/hiv-fhir-ig/ValueSet/HIV.D.DE6",
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/v2/0203",
+        "code" : "ACSN",
+        "display" : "Accession ID"
+      }],
+      "text" : "Accession ID"
+    },
+    "system" : "https://api.staging.openconceptlab.org"
+  }],
+  "version" : "0.1.0",
+  "name" : "Entry point for facility-level testing",
+  "title" : "Entry point for facility-level testing",
+  "status" : "active",
+  "date" : "2026-04-15T16:36:49+03:00",
+  "publisher" : "intellisoftkenya",
+  "contact" : [{
+    "name" : "intellisoftkenya",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.intellisoftkenya.com/"
+    }]
+  }],
+  "description" : "0.1.0",
+  "compose" : {
+    "include" : [{
+      "system" : "https://fhir.staging.openconceptlab.org/orgs/Kenya_SMART_Guidelines/ValueSet/HIV.D.DE6/",
+      "concept" : [{
+        "code" : "emergency"
+      },
+      {
+        "code" : "pmtct-anc1-only"
+      },
+      {
+        "code" : "post-anc1-pregnancy"
+      },
+      {
+        "code" : "tb"
+      },
+      {
+        "code" : "pediatric-less-than-five-clinic"
+      },
+      {
+        "code" : "pmtct-anc1-breastfeeding"
+      },
+      {
+        "code" : "vct"
+      },
+      {
+        "code" : "vmmc"
+      },
+      {
+        "code" : "Index"
+      },
+      {
+        "code" : "malnutrition"
+      },
+      {
+        "code" : "inpatient"
+      },
+      {
+        "code" : "sns"
+      },
+      {
+        "code" : "sti"
+      },
+      {
+        "code" : "other-pitc"
+      }]
+    }]
+  }
+}

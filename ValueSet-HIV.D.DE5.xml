@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="HIV.D.DE5"/>
+  <meta>
+    <lastUpdated value="2024-07-02T09:13:39.228191Z"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet HIV.D.DE5</b></p><a name="HIV.D.DE5"> </a><a name="hcHIV.D.DE5"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Last updated: 2024-07-02 09:13:39+0000</p></div><ul><li>Include these codes as defined in <code>https://fhir.staging.openconceptlab.org/orgs/Kenya_SMART_Guidelines/ValueSet</code><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td>9860237</td><td/></tr><tr><td>9860239</td><td/></tr><tr><td>community-based</td><td/></tr><tr><td>other-community-based-testing</td><td/></tr></table></li></ul></div>
+  </text>
+  <url value="https://nawitech.github.io/hiv-fhir-ig/ValueSet/HIV.D.DE5"/>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://hl7.org/fhir/v2/0203"/>
+        <code value="ACSN"/>
+        <display value="Accession ID"/>
+      </coding>
+      <text value="Accession ID"/>
+    </type>
+    <system value="https://api.staging.openconceptlab.org"/>
+    <value value="/orgs/Kenya_SMART_Guidelines/ValueSet/HIV.D.DE5/"/>
+  </identifier>
+  <version value="0.1.0"/>
+  <name value="Entry point for community-level testing"/>
+  <title value="Entry point for community-level testing"/>
+  <status value="active"/>
+  <date value="2026-04-15T16:36:49+03:00"/>
+  <publisher value="intellisoftkenya"/>
+  <contact>
+    <name value="intellisoftkenya"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.intellisoftkenya.com/"/>
+    </telecom>
+  </contact>
+  <description value="0.1.1"/>
+  <compose>
+    <include>
+      <system value="https://fhir.staging.openconceptlab.org/orgs/Kenya_SMART_Guidelines/ValueSet"/>
+      <concept>
+        <code value="9860237"/>
+      </concept>
+      <concept>
+        <code value="9860239"/>
+      </concept>
+      <concept>
+        <code value="community-based"/>
+      </concept>
+      <concept>
+        <code value="other-community-based-testing"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

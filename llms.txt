@@ -1,0 +1,99 @@
+# fhir.hivfhirIg#0.1.0: null
+
+## Pages
+
+* [Home](index.md)
+* [Artifacts Summary](artifacts.md)
+* [](Library-HIVIND28_effective-data-requirements-testing.md)
+* [Core Data Elements](core-data-elements.md)
+* [Library](Library-HIVIND27_effective-data-requirements.md)
+* [Library](Library-HIVIND30_effective-data-requirements.md)
+* [Indicators and Monitoring](indicators-and-monitoring.md)
+* [Library](Library-HIVIND18_effective-data-requirements.md)
+* [Business Processes and Workflows](business-processes.md)
+* [Non-functional Requirements](non-functional-requirements.md)
+* [](Library-HIVIND30_effective-data-requirements-testing.md)
+* [Generic Personas](generic-personas.md)
+* [Functional Requirements](functional-requirements.md)
+* [Decision Support Logic](decision-support-logic.md)
+* [](Library-HIVIND27_effective-data-requirements-testing.md)
+* [Library](Library-HIVIND28_effective-data-requirements.md)
+* [](Library-HIVIND18_effective-data-requirements-testing.md)
+* [Concepts](concepts.md)
+* [](Library-HIVIND29_effective-data-requirements-testing.md)
+* [Business Requirements](business-requirements.md)
+* [Deployment](deployment.md)
+* [User Scenarios](user-scenarios.md)
+* [Library](Library-HIVIND29_effective-data-requirements.md)
+
+## Resources
+
+### CodeSystems
+
+* [CIEL](CodeSystem-CIEL.md)
+* [HIV Indicators](CodeSystem-tx-curr.md)
+
+### ValueSets
+
+* [EnrollmentMethodsforHIVProgram](ValueSet-EnrollmentMethodsforHIVProgram.md)
+* [New Enrollment](ValueSet-HIV.B.DE3.md)
+* [Entry point for community-level testing](ValueSet-HIV.D.DE5.md)
+* [Entry point for facility-level testing](ValueSet-HIV.D.DE6.md)
+* [Test result](ValueSet-HIV.D.DE7.md)
+* [Test results received](ValueSet-HIV.D.DE8.md)
+* [HIV Testing Services Setting](ValueSet-HTS.setting.md)
+* [History of antiretroviral therapy (situation)](ValueSet-OnARV.md)
+* [AdverseEvent Type](ValueSet-adverse-event-type.md)
+* [Entry Point](ValueSet-entry.point.md)
+* [Pregnancy Status Value Set](ValueSet-pregnancy-status-value-set.md)
+* [Transfer in](ValueSet-transfer.in.md)
+
+### Resource Profiles
+
+* [ConditionProfile](StructureDefinition-ConditionProfile.md)
+* [DiagnosticReportProfile](StructureDefinition-DiagnosticReportProfile.md)
+* [EncounterProfile](StructureDefinition-EncounterProfile.md)
+* [MedicationProfile](StructureDefinition-MedicationProfile.md)
+* [ObservationProfile](StructureDefinition-ObservationProfile.md)
+* [PatientProfile](StructureDefinition-PatientProfile.md)
+
+### Devices
+
+* [cqf-tooling](Device-cqf-tooling.md)
+
+### ImplementationGuides
+
+* [HIVFHIRIG](index.md)
+
+### Libraries
+
+* [FHIRCommon](Library-FHIRCommon.md)
+* [FHIRHelpers](Library-FHIRHelpers.md)
+* [HIVCommon](Library-HIVCommon.md)
+* [HIVConcepts](Library-HIVConcepts.md)
+* [HIVConceptsCustom](Library-HIVConceptsCustom.md)
+* [HIVConfig](Library-HIVConfig.md)
+* [HIVElements](Library-HIVElements.md)
+* [HIV.IND.18 Logic](Library-HIVIND18Logic.md)
+* [HIV.IND.27 Logic](Library-HIVIND27Logic.md)
+* [HIV.IND.28 Logic](Library-HIVIND28Logic.md)
+* [HIV.IND.29 Logic](Library-HIVIND29Logic.md)
+* [HIV.IND.30 Logic](Library-HIVIND30Logic.md)
+* [HIVIndicatorElements](Library-HIVIndicatorElements.md)
+* [WHOCommon](Library-WHOCommon.md)
+* [WHOConcepts](Library-WHOConcepts.md)
+* [WHOElements](Library-WHOElements.md)
+* [WHOEncounterElements](Library-WHOEncounterElements.md)
+
+### Measures
+
+* [HIV.IND.18 People living with HIV who know their HIV status (first 95)](Measure-HIVIND18.md)
+* [HIV.IND.27 People living with HIV on ART](Measure-HIVIND27.md)
+* [HIV.IND.28 Total attrition from ART](Measure-HIVIND28.md)
+* [HIV.IND.29 People living with HIV on ART who have suppressed viral load](Measure-HIVIND29.md)
+* [HIV.IND.30 New ART patients](Measure-HIVIND30.md)
+
+### Examples
+
+* [PatientProfileExample (Patient)](Patient-PatientProfileExample.md)
+* [HIVObservationHIVCondition (StructureMap)](StructureMap-HIVObservationHIVCondition.md)

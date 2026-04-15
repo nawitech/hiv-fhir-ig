@@ -1,0 +1,65 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://nawitech.github.io/hiv-fhir-ig/ValueSet/EnrollmentMethodsforHIVProgram> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "EnrollmentMethodsforHIVProgram"] ; # 
+  fhir:meta [
+     fhir:lastUpdated [ fhir:v "2023-09-01T14:06:03.742108Z"^^xsd:dateTime ]
+  ] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet EnrollmentMethodsforHIVProgram</b></p><a name=\"EnrollmentMethodsforHIVProgram\"> </a><a name=\"hcEnrollmentMethodsforHIVProgram\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Last updated: 2023-09-01 14:06:03+0000</p></div><ul><li>Include all codes defined in <code>https://path-global-health.github.io/MERindicators/CodeSystem/EnrollmentMethods</code><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span></li></ul></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://path-global-health.github.io/MERindicators/ValueSet/EnrollmentMethodsforHIVProgram"^^xsd:anyURI ;
+     fhir:l <https://path-global-health.github.io/MERindicators/ValueSet/EnrollmentMethodsforHIVProgram>
+  ] ; # 
+  fhir:identifier ( [
+     fhir:type [
+       fhir:coding ( [
+         fhir:system [
+           fhir:v "http://hl7.org/fhir/v2/0203"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/v2/0203>
+         ] ;
+         fhir:code [ fhir:v "ACSN" ] ;
+         fhir:display [ fhir:v "Accession ID" ]
+       ] ) ;
+       fhir:text [ fhir:v "Accession ID" ]
+     ] ;
+     fhir:system [
+       fhir:v "https://api.staging.openconceptlab.org"^^xsd:anyURI ;
+       fhir:l <https://api.staging.openconceptlab.org>
+     ] ;
+     fhir:value [ fhir:v "/orgs/Kenya_SMART_Guidelines/ValueSet/EnrollmentMethodsforHIVProgram/" ]
+  ] ) ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "EnrollmentMethodsforHIVProgram"] ; # 
+  fhir:title [ fhir:v "EnrollmentMethodsforHIVProgram"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:date [ fhir:v "2023-09-01T00:14:22Z"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "intellisoftkenya"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "intellisoftkenya" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://www.intellisoftkenya.com/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "1"] ; # 
+  fhir:compose [
+     fhir:include ( [
+       fhir:system [
+         fhir:v "https://path-global-health.github.io/MERindicators/CodeSystem/EnrollmentMethods"^^xsd:anyURI ;
+         fhir:l <https://path-global-health.github.io/MERindicators/CodeSystem/EnrollmentMethods>
+       ]
+     ] )
+  ] . # 
+
+# -------------------------------------------------------------------------------------
+
