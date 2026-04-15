@@ -5,7 +5,7 @@ CodeSystem: CIEL
 Id: CIEL
 Title: "CIEL"
 Description: "0.1.1"
-* ^url = "https://IntelliSOFT-Consulting.github.io/HIV-FHIR-IG/CodeSystem/CIEL"
+* ^url = "https://nawitech.github.io/hiv-fhir-ig/CodeSystem/CIEL"
 * ^status = #active
 * ^language = #en
 * ^count = 97

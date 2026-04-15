@@ -112,7 +112,7 @@ Description: "0.1.1"
 * ^jurisdiction = $m49.htm#001 "World"
 * ^publisher = "PATH"
 * ^experimental = true
-* SNOMED_CT_INT#432101000124108 "History of antiretroviral therapy (situation)"
+* http://snomed.info/sct#432101000124108 "History of antiretroviral therapy (situation)"
 * $OpenHIE#432101000124108 "History of antiretroviral therapy (situation)"
 * $CIEL#160119 "CURRENTLY TAKING ARV"
 

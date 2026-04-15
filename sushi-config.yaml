@@ -4,7 +4,7 @@
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 id: fhir.hivfhirIg
-canonical: https://IntelliSOFT-Consulting.github.io/HIV-FHIR-IG
+canonical: https://nawitech.github.io/hiv-fhir-ig
 name: HIV-FHIR-IG
 # title: Example Title
 # description: Example Implementation Guide for getting started with SUSHI
